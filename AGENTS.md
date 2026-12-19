@@ -2,7 +2,8 @@
 
 Context for AI agents (and humans) working on this repo. Keep this file
 current: when a change alters architecture, invariants, or version state,
-update it in the same commit.
+update it in the same commit. Deeper context lives in `context/`
+(`architecture.md`, `design.md`) — maintain those alongside this file.
 
 ## What this is
 
