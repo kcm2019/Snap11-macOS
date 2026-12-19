@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Snap11 is intentionally NOT sandboxed: moving/resizing other apps'
+	     windows via the Accessibility API and installing a global event tap
+	     are incompatible with the App Sandbox. The explicit false documents
+	     that choice; it is also the default when the key is absent.
+	     Hardened runtime is OFF in the Xcode project (ad-hoc local build);
+	     enable it and sign with a real identity before any notarized
+	     distribution. -->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+</dict>
+</plist>
